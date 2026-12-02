@@ -153,7 +153,7 @@ table th {
   background-color: var(--r-heading-color);
 }
 
-/* for scrollable elements */
+/* scrollable elements */
 
 .scrollable {
   overflow-y: auto;
@@ -170,7 +170,8 @@ wide {
   font-weight: bold;
 }
 
-/* For convenience, centering and right-justifying a block of text */
+/* centering and right-justifying a block of text */
+
 centered {
   text-align: center;
 }
@@ -179,7 +180,126 @@ right-justified {
   text-align: right;
 }
 
-/* For passages and verses */
+/* flexes */
+
+flex-left {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+flex-left > * {
+  padding: 0.15em;
+}
+
+flex-center {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+flex-center > * {
+  padding: 0.15em;
+}
+
+flex-right {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+flex-right > * {
+  padding: 0.15em;
+}
+
+/* grids */
+
+grid-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+grid-1-2 {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+grid-1-3 {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+grid-1-4 {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+grid-1-5 {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+}
+
+grid-1-6 {
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+}
+
+grid-1-7 {
+    display: grid;
+    grid-template-columns: 1fr 7fr;
+}
+
+/* simple shapes */
+
+red-square, red-rectangle, red-circle {
+  background-color: #ff4102;
+}
+
+orange-square, orange-rectangle, orange-circle {
+  background-color: #ffad14;
+}
+
+yellow-square, yellow-rectangle, yellow-circle {
+  background-color: #ffe30f;
+}
+
+green-square, green-rectangle, green-circle {
+  background-color: #01de1e;
+}
+
+blue-square, blue-rectangle, blue-circle {
+  background-color: #00abfb;
+}
+
+purple-square, purple-rectangle, purple-circle {
+  background-color: #c640ff;
+}
+
+red-square, orange-square, yellow-square, green-square, blue-square, purple-square {
+  color: black;
+  width: 150px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+}
+
+red-rectangle, orange-rectangle, yellow-rectangle, green-rectangle, blue-rectangle, purple-rectangle {
+  color: black;
+  width: 300px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+}
+
+red-circle, orange-circle, yellow-circle, green-circle, blue-circle, purple-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* for passages and verses */
 
 .passage {
   font-family: var(--l-passage-font);

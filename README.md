@@ -476,7 +476,7 @@ Slightly more complex example:
 </lesson-animate>
 ```
 
-These examples really doesn't do the auto-animation feature justice.  Look at [Reveal.js's documentation on auto-animation](https://revealjs.com/auto-animate/) for more details.
+These examples really don't do the auto-animation feature justice.  Look at [Reveal.js's documentation on auto-animation](https://revealjs.com/auto-animate/) for more details.
 
 
 ### Themes
