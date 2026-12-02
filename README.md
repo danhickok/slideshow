@@ -512,7 +512,7 @@ You can create your own theme by copying the corresponding .css file in the "dis
 
 #### _Theme backgrounds_
 
-Every theme available in this app has a set of four background images in the "images" folder: one for the welcome slide, one for the title slide, one for the section slide, and a background image for all other slides.
+Every theme available in this app has a set of four background images in the "styles" folder: one for the welcome slide, one for the title slide, one for the section slide, and a background image for all other slides.
 
 For example, the "serif" theme has "serif-welcome.png", "serif-title.png", "serif-section.png", and "serif-background.png".
 
@@ -529,7 +529,7 @@ To do this, enclose the slide's contents in a `<lesson-image>` tag.  This tag ha
 Example:
 
 ```plaintext
-<lesson-image src="../../images/smiling-ferrets.png">
+<lesson-image src="images/smiling-ferrets.png">
 
 Slide content goes here
 
@@ -541,7 +541,7 @@ A self-closing `<lesson-image>` tag can work as the entire contents of the slide
 Example:
 
 ```plaintext
-<lesson-image src="../../images/ancient-map.jpg" />
+<lesson-image src="images/ancient-map.jpg" />
 ```
 
 ***Tip:*** Images formatted for the slideshow's target resolution of 1920x1080 pixels will work best.

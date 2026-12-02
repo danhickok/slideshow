@@ -2,7 +2,7 @@
 
 # Welcome Message<br>Goes Here
 
-<img src="./images/logo.png" width="256" height="256">
+<img src="images/logo.png" width="256" height="256">
 
 #### Lesson Date Goes Here
 
@@ -69,7 +69,7 @@ Tags for special slides:
 
 ---
 
-<lesson-image src="../../images/ancient-map.jpg" />
+<lesson-image src="images/ancient-map.jpg" />
 
 ===
 
@@ -86,7 +86,7 @@ it's pointing to in the audience view.
 
 ---
 
-<lesson-image src="../../images/example-left-background.png">
+<lesson-image src="images/example-left-background.png">
 
 <lesson-right>
 
@@ -101,7 +101,7 @@ your slide.
 
 ---
 
-<lesson-image src="../../images/example-right-background.png">
+<lesson-image src="images/example-right-background.png">
 
 <lesson-left style="color: white; text-align: right;">
 
@@ -278,7 +278,7 @@ It even works on images:
 
 <lesson-right>
 
-![](../images/mickey_mouse.png) {f}
+![](images/mickey_mouse.png) {f}
 
 </lesson-right>
 

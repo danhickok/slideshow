@@ -27,13 +27,13 @@
   --r-overlay-element-bg-color: 0 0 0;
   --r-overlay-element-fg-color: 240 240 240;
   --l-lesson-common-background-color: #f0f1eb;
-  --l-lesson-common-background-image: url("../../images/serif-background.png");
+  --l-lesson-common-background-image: url("serif-background.png");
   --l-lesson-welcome-background-color: #f0f1eb;
-  --l-lesson-welcome-background-image: url("../../images/serif-welcome.png");
+  --l-lesson-welcome-background-image: url("serif-welcome.png");
   --l-lesson-title-background-color: #f0f1eb;
-  --l-lesson-title-background-image: url("../../images/serif-title.png");
+  --l-lesson-title-background-image: url("serif-title.png");
   --l-lesson-section-background-color: #f0f1eb;
-  --l-lesson-section-background-image: url("../../images/serif-section.png");
+  --l-lesson-section-background-image: url("serif-section.png");
   --l-passage-font: "Palatino Linotype", "Book Antiqua", Palatino, FreeSerif, serif;
   --l-passage-color: #222;
   --l-passage-background-color: #ddddda;
@@ -46,7 +46,7 @@
 /* Custom for lessons */
 .lesson-section-background {
   background-color: #f0f1eb;
-  background-image: url("../../images/serif.jpg");
+  background-image: url("serif.jpg");
   background-size: cover;
 }
 
