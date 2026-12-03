@@ -337,45 +337,19 @@ Use {&ZeroWidthSpace;hcb&ZeroWidthSpace;} to <span>{hcb} highlight text blue the
 
 <lesson-animate>
 
-<h4 data-id="header">Whole Slide Animation</h4>
+#### Whole Slide Animation
 
 Use the `<lesson-animate>` tag in adjacent slides. It's as easy as
 
-<div style="display: flex;">
-  <div
-    data-id="circle1"
-    style="color: black;
-      background-color: #ff4102;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    1
-  </div>
-  <div
-    data-id="circle2"
-    style="color: black;
-      background-color: #ffe30f;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    2
-  </div>
-  <div
-    data-id="circle3"
-    style="color: black;
-      background-color: #00ff21;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    3
-  </div>
-</div>
+<flex-left>
+
+<red-circle>1</red-circle>
+
+<yellow-circle>2</yellow-circle>
+
+<green-circle>3</green-circle>
+
+</flex-left>
 
 </lesson-animate>
 
@@ -383,73 +357,23 @@ Use the `<lesson-animate>` tag in adjacent slides. It's as easy as
 
 <lesson-animate>
 
-<h4 data-id="header">Whole Slide Animation</h4>
+#### Whole Slide Animation
 
-<div style="display: grid; grid-template-columns: 250px auto">
-  
-  <div
-    data-id="circle1"
-    data-auto-animate-delay="0"
-    style="color: black;
-      background-color: #ff4102;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    1
-  </div>
-  
-  <div
-    data-auto-animate-delay="0.6"
-    style="display: grid;
-      place-items: center start;">
-    Put the contents of each adjacent slide in a &lt;lesson-animate&gt; tag.
-  </div>
-  
-  <div
-    data-id="circle2"
-    data-auto-animate-delay="0.1"
-    style="color: black;
-      background-color: #ffe30f;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 80px 20px;">
-    2
-  </div>
+<grid-1-7>
 
-  <div
-    data-auto-animate-delay="0.9"
-    style="display: grid;
-      place-items: center start;">
-    Give each element that exists in both slides an ID (using the "data-id"
-    attribute) so that Reveal's display engine can match them up.
-  </div>
+<red-circle>1</red-circle>
 
-  <div
-    data-id="circle3"
-    data-auto-animate-delay="0.2"
-    style="color: black;
-      background-color: #00ff21;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 40px 20px;">
-    3
-  </div>
+Put the contents of each adjacent slide in a &lt;lesson-animate&gt; tag.
 
-  <div
-    data-auto-animate-delay="1.2"
-    style="display: grid;
-      place-items: center start;">
-    Add a "data-auto-animate-delay" attribute to each element in the second
-    slide to provide a fractional number of seconds of delay.
-  </div>
+<yellow-circle>2</yellow-circle>
 
-</div>
+Elements are matched automatically.  (Use a "data-id" attribute to control matching.)
+
+<green-circle>3</green-circle>
+
+Use a "data-auto-animate-delay" attribute for a fractional number of seconds of delay.
+
+</grid-1-7>
 
 </lesson-animate>
 
