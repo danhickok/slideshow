@@ -363,15 +363,21 @@ Use the `<lesson-animate>` tag in adjacent slides. It's as easy as
 
 <red-circle>1</red-circle>
 
+<div data-auto-animate-delay="0.8">
 Put the contents of each adjacent slide in a &lt;lesson-animate&gt; tag.
+</div>
 
 <yellow-circle>2</yellow-circle>
 
+<div data-auto-animate-delay="1.6">
 Elements are matched automatically.  (Use a "data-id" attribute to control matching.)
+</div>
 
 <green-circle>3</green-circle>
 
+<div data-auto-animate-delay="2.4">
 Use a "data-auto-animate-delay" attribute for a fractional number of seconds of delay.
+</div>
 
 </grid-1-7>
 
