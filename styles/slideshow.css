@@ -1,4 +1,6 @@
+/*****************************************/
 /* these override the Reveal.js defaults */
+/*****************************************/
 
 :root {
   --r-main-font-size: 64pt;
@@ -16,7 +18,9 @@
   text-align: left;
 }
 
-/* for simplified text of slide types */
+/*******************/
+/* for slide types */
+/*******************/
 
 .lesson-common-background {
   background-color: var(--l-lesson-common-background-color);
@@ -127,14 +131,18 @@ lesson-float {
   box-shadow: 0 20px 75px rgba(0, 0, 0, 0.3);
 }
 
+/*****************************/
 /* vertical spacing on lists */
+/*****************************/
 
 ul li,
 ol li {
   margin-bottom: 0.3em;
 }
 
+/********************************************************/
 /* because I'm opinionated about how tables should look */
+/********************************************************/
 
 table {
   font-size: 0.75em;
@@ -153,7 +161,9 @@ table th {
   background-color: var(--r-heading-color);
 }
 
-/* for scrollable elements */
+/***********************/
+/* scrollable elements */
+/***********************/
 
 .scrollable {
   overflow-y: auto;
@@ -163,14 +173,39 @@ table th {
   padding: 0.3em;
 }
 
+/*******************/
 /* Full width text */
+/*******************/
 
 wide {
   display: inline;
   font-weight: bold;
 }
 
-/* For convenience, centering and right-justifying a block of text */
+/******************/
+/* general sizing */
+/******************/
+
+smallest {
+  font-size: 0.50em;
+}
+
+smaller {
+  font-size: 0.75em;
+}
+
+larger {
+  font-size: 1.25em;
+}
+
+largest {
+  font-size: 1.5em;
+}
+
+/**************************************************/
+/* centering and right-justifying a block of text */
+/**************************************************/
+
 centered {
   text-align: center;
 }
@@ -179,7 +214,279 @@ right-justified {
   text-align: right;
 }
 
-/* For passages and verses */
+/**********/
+/* flexes */
+/**********/
+
+flex-left {
+  display: flex;
+  row-gap: 0px;
+  column-gap: 75px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+flex-center {
+  display: flex;
+  row-gap: 0px;
+  column-gap: 75px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+flex-right {
+  display: flex;
+  row-gap: 0px;
+  column-gap: 75px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/*********/
+/* grids */
+/*********/
+
+grid-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+grid-1-2 {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+}
+
+grid-1-3 {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  align-items: center;
+}
+
+grid-1-4 {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  align-items: center;
+}
+
+grid-1-5 {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  align-items: center;
+}
+
+grid-1-6 {
+  display: grid;
+  grid-template-columns: 1fr 6fr;
+  align-items: center;
+}
+
+grid-1-7 {
+  display: grid;
+  grid-template-columns: 1fr 7fr;
+  align-items: center;
+}
+
+grid-2-1 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+}
+
+grid-3-1 {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  align-items: center;
+}
+
+grid-4-1 {
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  align-items: center;
+}
+
+grid-5-1 {
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+  align-items: center;
+}
+
+grid-6-1 {
+  display: grid;
+  grid-template-columns: 6fr 1fr;
+  align-items: center;
+}
+
+grid-7-1 {
+  display: grid;
+  grid-template-columns: 7fr 1fr;
+  align-items: center;
+}
+
+grid-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+}
+
+grid-1-2-1 {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+}
+
+grid-1-3-1 {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  align-items: center;
+}
+
+grid-1-4-1 {
+  display: grid;
+  grid-template-columns: 1fr 4fr 1fr;
+  align-items: center;
+}
+
+grid-1-5-1 {
+  display: grid;
+  grid-template-columns: 1fr 5fr 1fr;
+  align-items: center;
+}
+
+grid-1-6-1 {
+  display: grid;
+  grid-template-columns: 1fr 6fr 1fr;
+  align-items: center;
+}
+
+grid-1-7-1 {
+  display: grid;
+  grid-template-columns: 1fr 7fr 1fr;
+  align-items: center;
+}
+
+grid-2-1-2 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  align-items: center;
+}
+
+grid-3-1-3 {
+  display: grid;
+  grid-template-columns: 3fr 1fr 3fr;
+  align-items: center;
+}
+
+grid-4-1-4 {
+  display: grid;
+  grid-template-columns: 4fr 1fr 4fr;
+  align-items: center;
+}
+
+/*****************/
+/* simple shapes */
+/*****************/
+
+red-square,
+red-rectangle,
+red-circle,
+red-arrow {
+  background-color: #ff4102;
+}
+
+orange-square,
+orange-rectangle,
+orange-circle,
+orange-arrow {
+  background-color: #ffad14;
+}
+
+yellow-square,
+yellow-rectangle,
+yellow-circle,
+yellow-arrow {
+  background-color: #ffe30f;
+}
+
+green-square,
+green-rectangle,
+green-circle,
+green-arrow {
+  background-color: #01de1e;
+}
+
+blue-square,
+blue-rectangle,
+blue-circle,
+blue-arrow {
+  background-color: #00abfb;
+}
+
+purple-square,
+purple-rectangle,
+purple-circle,
+purple-arrow {
+  background-color: #c640ff;
+}
+
+red-square,
+orange-square,
+yellow-square,
+green-square,
+blue-square,
+purple-square {
+  color: black;
+  width: 150px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+}
+
+red-rectangle,
+orange-rectangle,
+yellow-rectangle,
+green-rectangle,
+blue-rectangle,
+purple-rectangle {
+  color: black;
+  width: fit-content;
+  height: 150px;
+  padding-left: 30px;
+  padding-right: 30px;
+  display: grid;
+  place-items: center;
+}
+
+red-circle,
+orange-circle,
+yellow-circle,
+green-circle,
+blue-circle,
+purple-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+red-arrow,
+orange-arrow,
+yellow-arrow,
+green-arrow,
+blue-arrow,
+purple-arrow {
+  width: 180px;
+  height: 150px;
+  clip-path: polygon(0% 0%, 85% 0%, 100% 50%, 85% 100%, 0% 100%);
+  display: grid;
+  place-items: center;
+}
+
+/***********************/
+/* passages and verses */
+/***********************/
 
 .passage {
   font-family: var(--l-passage-font);
@@ -207,11 +514,14 @@ verse {
   padding-right: 0.1em;
 }
 
+/*****************************/
 /* custom fragment animation */
+/*****************************/
 
 .fragment.blur {
   filter: blur(0.2em);
 }
+
 .fragment.blur.visible {
   filter: none;
 }

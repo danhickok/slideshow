@@ -55,13 +55,13 @@
   --r-overlay-element-bg-color: 240, 240, 240;
   --r-overlay-element-fg-color: 0, 0, 0;
   --l-lesson-common-background-color: #191919;
-  --l-lesson-common-background-image: url("../../images/black-background.png");
+  --l-lesson-common-background-image: url("black-background.png");
   --l-lesson-welcome-background-color: #191919;
-  --l-lesson-welcome-background-image: url("../../images/black-welcome.png");
+  --l-lesson-welcome-background-image: url("black-welcome.png");
   --l-lesson-title-background-color: #191919;
-  --l-lesson-title-background-image: url("../../images/black-title.png");
+  --l-lesson-title-background-image: url("black-title.png");
   --l-lesson-section-background-color: #191919;
-  --l-lesson-section-background-image: url("../../images/black-section.png");
+  --l-lesson-section-background-image: url("black-section.png");
   --l-passage-font: "Source Sans Pro", Helvetica, sans-serif;
   --l-passage-color: #fff;
   --l-passage-background-color: #3a3a3a;
@@ -74,7 +74,7 @@
 /* Custom for lessons */
 .lesson-section-background {
   background-color: white;
-  background-image: url("../../images/black.jpg");
+  background-image: url("black.jpg");
   background-size: cover;
 }
 

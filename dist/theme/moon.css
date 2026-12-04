@@ -35,13 +35,13 @@
   --r-overlay-element-bg-color: 240, 240, 240;
   --r-overlay-element-fg-color: 0, 0, 0;
   --l-lesson-common-background-color: #002b36;
-  --l-lesson-common-background-image: url("../../images/moon-background.png");
+  --l-lesson-common-background-image: url("moon-background.png");
   --l-lesson-welcome-background-color: #002b36;
-  --l-lesson-welcome-background-image: url("../../images/moon-welcome.png");
+  --l-lesson-welcome-background-image: url("moon-welcome.png");
   --l-lesson-title-background-color: #002b36;
-  --l-lesson-title-background-image: url("../../images/moon-title.png");
+  --l-lesson-title-background-image: url("moon-title.png");
   --l-lesson-section-background-color: #002b36;
-  --l-lesson-section-background-image: url("../../images/moon-section.png");
+  --l-lesson-section-background-image: url("moon-section.png");
   --l-passage-font: Lato, sans-serif;
   --l-passage-color: #fbfadb;
   --l-passage-background-color: #0b1d23;
@@ -54,7 +54,7 @@
 /* Custom for lessons */
 .lesson-section-background {
   background-color: #002b36;
-  background-image: url("../../images/moon.jpg");
+  background-image: url("moon.jpg");
   background-size: cover;
 }
 

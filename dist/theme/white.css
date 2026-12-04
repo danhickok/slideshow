@@ -56,12 +56,12 @@
   --r-overlay-element-fg-color: 240 240 240;
   --l-lesson-common-background-color: #fff;
   --l-lesson-welcome-background-color: #fff;
-  --l-lesson-common-background-image: url("../../images/white-background.png");
-  --l-lesson-welcome-background-image: url("../../images/white-welcome.png");
+  --l-lesson-common-background-image: url("white-background.png");
+  --l-lesson-welcome-background-image: url("white-welcome.png");
   --l-lesson-title-background-color: #fff;
-  --l-lesson-title-background-image: url("../../images/white-title.png");
+  --l-lesson-title-background-image: url("white-title.png");
   --l-lesson-section-background-color: #fff;
-  --l-lesson-section-background-image: url("../../images/white-section.png");
+  --l-lesson-section-background-image: url("white-section.png");
   --l-passage-font: "Source Sans Pro", Helvetica, sans-serif;
   --l-passage-color: #222;
   --l-passage-background-color: #f1f2f3;

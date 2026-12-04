@@ -2,7 +2,7 @@
 
 # Welcome Message<br>Goes Here
 
-<img src="./images/logo.png" width="256" height="256">
+<img src="images/logo.png" width="256" height="256">
 
 #### Lesson Date Goes Here
 
@@ -69,7 +69,7 @@ Tags for special slides:
 
 ---
 
-<lesson-image src="../../images/ancient-map.jpg" />
+<lesson-image src="images/ancient-map.jpg" />
 
 ===
 
@@ -86,7 +86,7 @@ it's pointing to in the audience view.
 
 ---
 
-<lesson-image src="../../images/example-left-background.png">
+<lesson-image src="images/example-left-background.png">
 
 <lesson-right>
 
@@ -101,7 +101,7 @@ your slide.
 
 ---
 
-<lesson-image src="../../images/example-right-background.png">
+<lesson-image src="images/example-right-background.png">
 
 <lesson-left style="color: white; text-align: right;">
 
@@ -211,6 +211,167 @@ by putting the text in a `<wide>` tag.
 
 ---
 
+You can override the default font size:
+
+<grid-1-2>
+
+`<largest>`
+
+<largest>
+150% of normal
+</largest>
+
+`<larger>`
+
+<larger>
+125% of normal
+</larger>
+
+`<smaller>`
+
+<smaller>
+75% of normal
+</smaller>
+
+`<smallest>`
+
+<smallest>
+50% of normal
+</smallest>
+
+</grid-1-2>
+
+---
+
+<lesson-top>
+
+Flex Layout
+
+</lesson-top>
+
+<lesson-bottom>
+
+Use `<flex-center>` to center elements:
+
+<flex-center>
+
+<red-square>1</red-square>
+
+<yellow-square>2</yellow-square>
+
+<blue-square>3</blue-square>
+
+</flex-center>
+
+Elements naturally flow horizontally and wrap around if there's not
+enough room.
+
+</lesson-bottom>
+
+---
+
+<lesson-top>
+
+Flex Layout
+
+</lesson-top>
+
+<lesson-bottom>
+
+Or use `<flex-left>` to left-align them:
+
+<flex-left>
+
+<red-square>1</red-square>
+
+<yellow-square>2</yellow-square>
+
+<blue-square>3</blue-square>
+
+</flex-left>
+
+Elements naturally flow horizontally and wrap around if there's not
+enough room.
+
+</lesson-bottom>
+
+---
+
+<lesson-top>
+
+Flex Layout
+
+</lesson-top>
+
+<lesson-bottom>
+
+Or use `<flex-right>` to right-align them:
+
+<flex-right>
+
+<red-square>1</red-square>
+
+<yellow-square>2</yellow-square>
+
+<blue-square>3</blue-square>
+
+</flex-right>
+
+Elements naturally flow horizontally and wrap around if there's not
+enough room.
+
+</lesson-bottom>
+
+---
+
+Use `<grid-x-y>` for two-column grids, where *x* and *y* specify column
+fractions.  `<grid-1-5>`:
+
+<grid-1-5>
+
+<red-arrow>1</red-arrow>
+
+On your marks...
+
+<yellow-arrow>2</yellow-arrow>
+
+Get set...
+
+<green-arrow>3</green-arrow>
+
+Go!
+
+</grid-1-5>
+
+---
+
+Use `<grid-x-y-z>` for three-column grids.\
+`<grid-1-1-1>`:
+
+<grid-1-1-1>
+
+Northwest
+
+North
+
+Northeast
+
+West
+
+Center
+
+East
+
+Southwest
+
+South
+
+Southeast
+
+</grid-1-1-1>
+
+---
+
 <lesson-section>
 
 # Bible Passages
@@ -254,7 +415,7 @@ passage---[6] without having to navigate to another slide.
 
 ---
 
-You can delay text (or anything) from appearing right away by including
+You can delay text (or almost anything) from appearing right away by including
 {&ZeroWidthSpace;f&ZeroWidthSpace;} anywhere on the line to fade in when it
 appears. For example,
 
@@ -278,7 +439,7 @@ It even works on images:
 
 <lesson-right>
 
-![](../images/mickey_mouse.png) {f}
+![](images/mickey_mouse.png) {f}
 
 </lesson-right>
 
@@ -337,45 +498,19 @@ Use {&ZeroWidthSpace;hcb&ZeroWidthSpace;} to <span>{hcb} highlight text blue the
 
 <lesson-animate>
 
-<h4 data-id="header">Whole Slide Animation</h4>
+#### Whole Slide Animation
 
 Use the `<lesson-animate>` tag in adjacent slides. It's as easy as
 
-<div style="display: flex;">
-  <div
-    data-id="circle1"
-    style="color: black;
-      background-color: #ff4102;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    1
-  </div>
-  <div
-    data-id="circle2"
-    style="color: black;
-      background-color: #ffe30f;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    2
-  </div>
-  <div
-    data-id="circle3"
-    style="color: black;
-      background-color: #00ff21;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    3
-  </div>
-</div>
+<flex-left>
+
+<red-circle>1</red-circle>
+
+<yellow-circle>2</yellow-circle>
+
+<green-circle>3</green-circle>
+
+</flex-left>
 
 </lesson-animate>
 
@@ -383,73 +518,29 @@ Use the `<lesson-animate>` tag in adjacent slides. It's as easy as
 
 <lesson-animate>
 
-<h4 data-id="header">Whole Slide Animation</h4>
+#### Whole Slide Animation
 
-<div style="display: grid; grid-template-columns: 250px auto">
-  
-  <div
-    data-id="circle1"
-    data-auto-animate-delay="0"
-    style="color: black;
-      background-color: #ff4102;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 20px;">
-    1
-  </div>
-  
-  <div
-    data-auto-animate-delay="0.6"
-    style="display: grid;
-      place-items: center start;">
-    Put the contents of each adjacent slide in a &lt;lesson-animate&gt; tag.
-  </div>
-  
-  <div
-    data-id="circle2"
-    data-auto-animate-delay="0.1"
-    style="color: black;
-      background-color: #ffe30f;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 80px 20px;">
-    2
-  </div>
+<grid-1-7>
 
-  <div
-    data-auto-animate-delay="0.9"
-    style="display: grid;
-      place-items: center start;">
-    Give each element that exists in both slides an ID (using the "data-id"
-    attribute) so that Reveal's display engine can match them up.
-  </div>
+<red-circle>1</red-circle>
 
-  <div
-    data-id="circle3"
-    data-auto-animate-delay="0.2"
-    style="color: black;
-      background-color: #00ff21;
-      width: 150px; height: 150px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      margin: 40px 20px;">
-    3
-  </div>
-
-  <div
-    data-auto-animate-delay="1.2"
-    style="display: grid;
-      place-items: center start;">
-    Add a "data-auto-animate-delay" attribute to each element in the second
-    slide to provide a fractional number of seconds of delay.
-  </div>
-
+<div data-auto-animate-delay="0.8">
+Put the contents of each adjacent slide in a &lt;lesson-animate&gt; tag.
 </div>
+
+<yellow-circle>2</yellow-circle>
+
+<div data-auto-animate-delay="1.6">
+Elements are matched automatically.  (Use a "data-id" attribute to control matching.)
+</div>
+
+<green-circle>3</green-circle>
+
+<div data-auto-animate-delay="2.4">
+Use a "data-auto-animate-delay" attribute for a fractional number of seconds of delay.
+</div>
+
+</grid-1-7>
 
 </lesson-animate>
 

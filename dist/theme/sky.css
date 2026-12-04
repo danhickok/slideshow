@@ -30,16 +30,16 @@
   --r-overlay-element-fg-color: 240 240 240;
   --l-lesson-common-background-color: #fff;
   --l-lesson-common-background-image:
-    url("../../images/sky-background.png"), radial-gradient(#f7fbfc, #8acbea);
+    url("sky-background.png"), radial-gradient(#f7fbfc, #8acbea);
   --l-lesson-welcome-background-color: #fff;
   --l-lesson-welcome-background-image:
-    url("../../images/sky-welcome.png"), radial-gradient(#f7fbfc, #8acbea);
+    url("sky-welcome.png"), radial-gradient(#f7fbfc, #8acbea);
   --l-lesson-title-background-color: #fff;
   --l-lesson-title-background-image:
-    url("../../images/sky-title.png"), radial-gradient(#f7fbfc, #8acbea);
+    url("sky-title.png"), radial-gradient(#f7fbfc, #8acbea);
   --l-lesson-section-background-color: #fff;
   --l-lesson-section-background-image:
-    url("../../images/sky-section.png"), radial-gradient(#f7fbfc, #8acbea);
+    url("sky-section.png"), radial-gradient(#f7fbfc, #8acbea);
   --l-passage-font: "Open Sans", sans-serif;
   --l-passage-color: #222;
   --l-passage-background-color: #e5f2fa;
@@ -52,7 +52,7 @@
 /* Custom for lessons */
 .lesson-section-background {
   background-color: #f7fbfc;
-  background-image: url("../../images/sky.jpg");
+  background-image: url("sky.jpg");
   background-size: cover;
 }
 
