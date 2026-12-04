@@ -12,12 +12,12 @@ Reveal.js provides a way to define slides using HTML.  It optionally lets you us
 
 * Define your **entire presentation** with a single plain text file in Markdown format.
 * **Quote characters are automatically &ldquo;curled&rdquo;** for you, so you can type plain old straight quotes in your content, but have it look more natural when presented.
-* Since Markdown allows you to include HTML tags, you can **mix plain text and any HTML,** including styled text, images, graphics, videos &mdash; whatever you wish.
+* Since Markdown allows you to include HTML elements, you can **mix plain text and any HTML,** including styled text, images, graphics, videos &mdash; whatever you wish.
 * All slides have **background graphics.**  The welcome slide, title slide, and section slides can each have their own background different from the other slides.  And any slide can be given its own unique background image.
 * A **speaker's view** (provided by a Reveal.js plugin) lets you include speaker's notes and preview the next slide in a separate window.  The speaker's view also includes a timer.
 * **A pointer is available** to let you draw attention to parts of your slide using your mouse.  The pointer simultaneously appears on both the audience view and speaker's view.
 * A **scrollable text box** can be added to any slide, making it easy to present a long section of text without having to spread it over multiple slides.  The box scrolls simultaneously in both the audience view and speaker's view.
-* While the slideshow is visible to the audience, **the computer's sleep functionality is suspended** (so you don't have the presentation suddenly disappear after a brief pause).
+* While the slideshow is visible to the audience, **the computer's sleep functionality is suspended** (so you don't have the presentation suddenly disappear while you're explaining something).
 * Use one of **over a dozen different themes** to style your slides, or create one of your own.
 
 The slides can be presented on any monitor, but they work best on an FHD resolution (1920x1080) monitor or TV.  The default font allows for 8-10 lines of text per slide, so the presentation on a large TV is readable even from the back of a large room.
@@ -37,7 +37,6 @@ Modify the text of the file "content.md" to define your slide content.  Each sli
 You can have as many slides as you want, all defined in this one file.  For example:
 
 ```plaintext
-
 First slide contents goes here
 
 ---
@@ -47,14 +46,12 @@ Second slide contents goes here
 ---
 
 Third slide contents goes here
-
 ```
 It's that easy.
 
 If you want to include speaker notes for a slide, separate the slide content from the notes with three equals signs, with an empty line above and below them like this:
 
 ```plaintext
-
 First slide contents goes here
 
 ---
@@ -68,7 +65,6 @@ Speaker notes for the second slide go here
 ---
 
 Third slide contents goes here
-
 ```
 The speaker notes show up only in the speaker's view.  (How to turn that on is covered later.)
 
@@ -81,7 +77,7 @@ The rest of this document describes how to add style, color, and animation to yo
 
 ### Markdown formatting
 
-Markdown conventions are translated into formatted text when the slides are presented.
+Markdown conventions are translated into formatted text when the slides are presented.  Here are the most common ones:
 
 | Symbol | What it does |
 | --- | --- |
@@ -98,16 +94,16 @@ Markdown conventions are translated into formatted text when the slides are pres
 | \ | (in front of another character) Display the character as-is |
 | \ | (at end of line) Add a line break |
 | \* Text | A bulleted list item begins with an asterisk and a space |
-| 1. Text | A numbered list item begins with a number, a period, and a space |
+| 1. Text | A numbered list item begins with any number, a period, and a space |
 
 Most Markdown conventions should work, including extended conventions for tables, code blocks, images, and so forth.  Consult the [Markdown Guide Cheat Sheet](https://www.markdownguide.org/cheat-sheet/) for more symbols.
 
 
-### Special slide tags
+### Special slide elements
 
-The following tags govern the look and behavior of the entire slide:
+The following elements govern the look and behavior of the entire slide:
 
-`<lesson-welcome>` &mdash; Enclose the content of your very first slide with this tag to make a welcome message.  The content is centered and the slide has its own background image.  (Background images are explained later.)
+`<lesson-welcome>` &mdash; Enclose the content of your very first slide with this element to make a welcome message.  The content is centered and the slide has its own background image.  (Background images are explained later.)
 
 Example:
 
@@ -120,7 +116,7 @@ Example:
 </lesson-welcome>
 ```
 
-`<lesson-title>` &mdash; Enclose the content of of your second slide with this tag to define the purpose of your presentation.  The content is centered and the slide has its own background image.
+`<lesson-title>` &mdash; Enclose the content of of your second slide with this element to define the purpose of your presentation.  The content is centered and the slide has its own background image.
 
 Example:
 
@@ -134,7 +130,7 @@ Tonight's Lesson:
 </lesson-title>
 ```
 
-`<lesson-section>` &mdash; Enclose the content of every slide that marks the beginning of a section with this tag.  The content is centered, and the slide transition sweeps to the left.  (All other slides use a fade transition.)
+`<lesson-section>` &mdash; Enclose the content of every slide that marks the beginning of a section with this element.  The content is centered, and the slide transition sweeps to the left.  (All other slides use a fade transition.)
 
 Example:
 
@@ -148,12 +144,12 @@ Example:
 ```
 
 
-### Special content tags
+### Special content elements
 
-The following tags provide some layout control by dividing a slide's content into parts:
+The following elements provide some layout control by dividing a slide's content into parts:
 
-`<lesson-left>` and `<lesson-right>` &mdash; These tags allow you to divide the
-slide into a left half and a right half.  (Note that these tags take up the entire vertical space of the slide, so this doesn't leave any vertical room for a header or footer in the slide content.)
+`<lesson-left>` and `<lesson-right>` &mdash; These elements allow you to divide the
+slide into a left half and a right half.  (Note that these elements take up the entire vertical space of the slide, so this doesn't leave any vertical room for a header or footer in the slide content.)
 
 Example:
 
@@ -179,27 +175,7 @@ Example:
 </lesson-right>
 ```
 
-`<lesson-float>` &mdash; This tag creates a centered box floating over the other contents of a slide.  Combined with animation (explained in the next section), this can add some emphasis to the slide contents.
-
-Example:
-
-```plaintext
-Superman is amazing.
-
-Superman is known for being faster than a bullet and stronger
-than a locomotive.
-
-But they never mention how he is compared to bottled milk or
-jazz music.  Or ferrets, for that matter.
-
-<lesson-float class="fragment">
-
-Note the use of absurdity here.
-
-</lesson-float>
-```
-
-`<lesson-top>` and `<lesson-bottom>` &mdash; These tags separate the contents of a slide into a title section at the top of the slide and a body section underneath it.
+`<lesson-top>` and `<lesson-bottom>` &mdash; These elements separate the contents of a slide into a title section at the top of the slide and a body section underneath it.
 
 The title is always positioned near the top of the slide and the body is always a given height, so the result is more like PowerPoint's default layout.  The title is automatically bolded and a little big larger than the other text.
 
@@ -224,11 +200,32 @@ common types:
 
 </lesson-bottom>
 ```
-### Special elements
 
-The following elements give you additional control over layout:
+`<lesson-float>` &mdash; This element creates a centered box floating over the other contents of a slide.  Combined with animation (explained in the next section), this can add some emphasis to the slide contents.
 
-`<centered>` and `<right-justified>` &mdash; Normally text in a slide is left-justified.  Use these tags to center or right-justify lines in the content.
+Example:
+
+```plaintext
+Superman is amazing.
+
+Superman is known for being faster than a bullet and stronger
+than a locomotive.
+
+But they never mention how he is compared to bottled milk or
+jazz music.  Or ferrets, for that matter.
+
+<lesson-float class="fragment">
+
+Note the use of absurdity here.
+
+</lesson-float>
+```
+
+### Utility elements
+
+The following handy elements give you additional control over layout:
+
+`<centered>` and `<right-justified>` &mdash; Normally text in a slide is left-justified.  Use these elements to center or right-justify lines in the content.
 
 Example:
 
@@ -249,7 +246,23 @@ Cool air calms ferrets
 
 </right-justified>
 ```
-`<wide>` &mdash; This tag makes its contents big enough to stretch horizontally across the entire slide.  The less text, the larger the font.
+
+`<largest>`, `<larger>`, `<smaller>`, and `<smallest>` &mdash; These elements let you override the default font.
+
+Example:
+
+```plaintext
+Ferrets are playful animals that make great pets.
+
+<smallest>
+
+*Unless you live in California or Hawaii, where it's illegal to
+own them.*
+
+</smallest>
+```
+
+`<wide>` &mdash; This element makes its contents big enough to stretch horizontally across the entire slide.  The less text, the larger the font.
 
 Example:
 
@@ -269,7 +282,7 @@ This is just a little smaller
 
 #### *Flex and Grid*
 
-`<flex-left>`, `<flex-center>`, and `<flex-right>` &mdash; These tags allow you to list elements in a row, be they paragraphs of text, images, or whatever.  The items are left-aligned, centered, or right-aligned, depending on the tag used.  The contents wrap around to the next row when they don't fit horizontally.
+`<flex-left>`, `<flex-center>`, and `<flex-right>` &mdash; These elements allow you to list elements in a row, be they paragraphs of text, images, or whatever.  The items are left-aligned, centered, or right-aligned, depending on the element used.  The contents wrap around to the next row when they don't fit horizontally.
 
 Example:
 
@@ -287,20 +300,74 @@ Item
 
 </flex-center>
 ```
+`<grid-a-b>` and `<grid-a-b-c>` &mdash; These are a family of elements that make it simple to lay out elements in a grid.  The *a*, *b*, and *c* are numbers that specify fractions of the horizontal space.  Two- or three- column grids are defined.
 
+When elements are specified, they fill the grid from left to right, filling the first column, then the second column, and so forth.
 
+Here are the possible values that can be used for two-column grids:
 
+| Element | What it does |
+| --- | --- |
+| `<grid-1-1>` | Each column takes half the width of the slide |
+| `<grid-1-2>` | The first column takes 1/3 and the second column takes 2/3 |
+| `<grid-1-3>` | The first column takes 1/4 and the second column takes 3/4 |
+| `<grid-1-4>` | The first column takes 1/5 and the second column takes 4/5 |
+| `<grid-1-5>` | The first column takes 1/6 and the second column takes 5/6 |
+| `<grid-1-6>` | The first column takes 1/7 and the second column takes 6/7 |
+| `<grid-1-7>` | The first column takes 1/8 and the second column takes 7/8 |
+| `<grid-2-1>` | The first column takes 2/3 and the second column takes 1/3 |
+| `<grid-3-1>` | The first column takes 3/4 and the second column takes 1/4 |
+| `<grid-4-1>` | The first column takes 4/5 and the second column takes 1/5 |
+| `<grid-5-1>` | The first column takes 5/6 and the second column takes 1/6 |
+| `<grid-6-1>` | The first column takes 6/7 and the second column takes 1/7 |
+| `<grid-7-1>` | The first column takes 7/8 and the second column takes 1/8 |
 
+Here are the possible values that can be used for three-column grids:
 
+| Element | What it does |
+| --- | --- |
+| `<grid-1-1-1>` | Each column takes a third of the width of the slide |
+| `<grid-1-2-1>` | Left and right are 1/4, and the middle is 1/2 |
+| `<grid-1-3-1>` | Left and right are 1/5, and the middle is 1/2 |
+| `<grid-1-4-1>` | Left and right are 1/6, and the middle is 1/2 |
+| `<grid-1-5-1>` | Left and right are 1/7, and the middle is 1/2 |
+| `<grid-1-6-1>` | Left and right are 1/8, and the middle is 1/2 |
+| `<grid-1-7-1>` | Left and right are 1/9, and the middle is 1/2 |
+| `<grid-2-1-2>` | Left and right are 2/5, and the middle is 1/5 |
+| `<grid-3-1-3>` | Left and right are 3/7, and the middle is 1/7 |
+| `<grid-4-1-4>` | Left and right are 4/9, and the middle is 1/9 |
 
+Example:
 
+```plaintext
+### Definitions
 
+<grid-1-4>
+
+Single
+
+One unique item
+
+Double
+
+Two items exactly the same
+
+Triple
+
+Three items exactly the same
+
+Ferret
+
+Stop it with the ferrets already
+
+</grid-1-4>
+```
 
 #### *Bible Passages*
 
-`<passage>` &mdash; This tag was designed specifically for Bible passages, but can be used for any text that exceeds the normal size of a slide.  The contents will scroll when you press the up or down arrow keys on the keyboard.
+`<passage>` &mdash; This element was designed specifically for Bible passages, but can be used for any text that exceeds the normal size of a slide.  The contents will scroll when you press the up or down arrow keys on the keyboard.
 
-This tag is designed to take up almost the entire vertical space of the slide, with a little bit of room at the top for a heading.  The scrollable contents appear with a slightly different background and (depending on the theme) a slightly different font.
+This element is designed to take up almost the entire vertical space of the slide, with a little bit of room at the top for a heading.  The scrollable contents appear with a slightly different background and (depending on the theme) a slightly different font.
 
 Example:
 
@@ -324,10 +391,36 @@ brackets removed.*
 
 ### Simple Shapes
 
+The following elements create simple shapes that can hold text:
 
+| Element | What it does |
+| --- | --- |
+| `<color-square>` | Draws a square |
+| `<color-circle>` | Draws a circle |
+| `<color-arrow>` | Draws an arrow pointing to the right |
+| `<color-rectangle>` | Draws a variable-width rectangle |
 
-***Tip:***  Empty lines around tags are important.  This helps Reveal.js's Markdown interpretation engine distinguish tags (as containers) from their contents.  If something doesn't look right, try separating the tags with empty lines.
+(Note: *color* can be "red", "orange", "yellow", "green", "blue", or "purple".)
 
+The square, circle, and arrow elements are all a fixed size that can hold one or two characters.  The rectangle element has a width that's defined by the size of its contents.
+
+Example:
+
+```plaintext
+<yellow-square> 42 </yellow-square>
+
+<red-circle></red-circle>
+
+<blue-arrow> Go </blue-arrow>
+
+<green-rectangle> Of late I dream of ferrets </green-rectangle>
+```
+
+<div style="border: 1pt solid black; padding: 10px;">
+
+***Tip:***  Empty lines around elements are important.  This helps Reveal.js's Markdown interpretation engine distinguish elements (as containers) from their contents.  If something doesn't look right, try separating the elements with empty lines.
+
+</div>
 
 ### Animation
 
@@ -385,9 +478,9 @@ Some of the animations available in the Reveal.js engine need to operate on a wh
 
 The line animation symbols are great for that little bit of movement that helps keep your audience's attention.  But sometimes you want something more eye-catching.  Reveal.js provides an automatic "tweening" feature that transforms/moves features appearing in adjacent slides.  
 
-The `<lesson-animate>` tag makes this possible.  Here's how to set it up:
+The `<lesson-animate>` element makes this possible.  Here's how to set it up:
 
-1. Define two or more adjacent slides; enclose each of the slides' contents with this tag.
+1. Define two or more adjacent slides; enclose each of the slides' contents with this element.
 1. Put elements in each slide.
 1. Define different colors or positions of these matching elements as desired for your animation.
 1. The Reveal.js engine does its best to match elements from each slide.  But you may need to add the same "data-id" attribute to matching elements in each slide to help Reveal.js more accurately match them up to make the transformation.
@@ -562,7 +655,7 @@ You can edit any of these image files as desired with your favorite image editin
 
 When it comes to slide presentations, monotony is your enemy.  To punch things up, you can include a custom background on any regular slide.
 
-To do this, enclose the slide's contents in a `<lesson-image>` tag.  This tag has a "src" attribute similar to an `<img>` tag, and that can refer to an image of your choosing.
+To do this, enclose the slide's contents in a `<lesson-image>` element.  This element has a "src" attribute similar to an `<img>` element, and that can refer to an image of your choosing.
 
 Example:
 
@@ -574,16 +667,18 @@ Slide content goes here
 </lesson-image>
 ```
 
-A self-closing `<lesson-image>` tag can work as the entire contents of the slide.  This is a great way to display a map when that's part of your presentation.
+A self-closing `<lesson-image>` element can work as the entire contents of the slide.  This is a great way to display a map when that's part of your presentation.
 
 Example:
 
 ```plaintext
 <lesson-image src="images/ancient-map.jpg" />
 ```
+<div style="border: 1pt solid black; padding: 10px;">
 
 ***Tip:*** Images formatted for the slideshow's target resolution of 1920x1080 pixels will work best.
 
+</div>
 
 
 ## 2. Start the web server

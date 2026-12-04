@@ -211,6 +211,38 @@ by putting the text in a `<wide>` tag.
 
 ---
 
+You can override the default font size:
+
+<grid-1-2>
+
+`<largest>`
+
+<largest>
+150% of normal
+</largest>
+
+`<larger>`
+
+<larger>
+125% of normal
+</larger>
+
+`<smaller>`
+
+<smaller>
+75% of normal
+</smaller>
+
+`<smallest>`
+
+<smallest>
+50% of normal
+</smallest>
+
+</grid-1-2>
+
+---
+
 <lesson-top>
 
 Flex Layout
@@ -292,6 +324,54 @@ enough room.
 
 ---
 
+Use `<grid-x-y>` for two-column grids, where *x* and *y* specify column
+fractions.  `<grid-1-5>`:
+
+<grid-1-5>
+
+<red-arrow>1</red-arrow>
+
+On your marks...
+
+<yellow-arrow>2</yellow-arrow>
+
+Get set...
+
+<green-arrow>3</green-arrow>
+
+Go!
+
+</grid-1-5>
+
+---
+
+Use `<grid-x-y-z>` for three-column grids.\
+`<grid-1-1-1>`:
+
+<grid-1-1-1>
+
+Northwest
+
+North
+
+Northeast
+
+West
+
+Center
+
+East
+
+Southwest
+
+South
+
+Southeast
+
+</grid-1-1-1>
+
+---
+
 <lesson-section>
 
 # Bible Passages
@@ -335,7 +415,7 @@ passage---[6] without having to navigate to another slide.
 
 ---
 
-You can delay text (or anything) from appearing right away by including
+You can delay text (or almost anything) from appearing right away by including
 {&ZeroWidthSpace;f&ZeroWidthSpace;} anywhere on the line to fade in when it
 appears. For example,
 
