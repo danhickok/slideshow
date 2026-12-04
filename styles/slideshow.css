@@ -198,32 +198,23 @@ right-justified {
 
 flex-left {
   display: flex;
+  column-gap: 75px;
   flex-wrap: wrap;
   justify-content: flex-start;
 }
 
-flex-left > * {
-  padding: 0.15em;
-}
-
 flex-center {
   display: flex;
+  column-gap: 75px;
   flex-wrap: wrap;
   justify-content: center;
 }
 
-flex-center > * {
-  padding: 0.15em;
-}
-
 flex-right {
   display: flex;
+  column-gap: 75px;
   flex-wrap: wrap;
   justify-content: flex-end;
-}
-
-flex-right > * {
-  padding: 0.15em;
 }
 
 /*********/
@@ -386,7 +377,6 @@ grid-7-1-7 {
   align-items: center;
 }
 
-/*****************/
 /*****************/
 /* simple shapes */
 /*****************/

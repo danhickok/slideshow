@@ -211,6 +211,87 @@ by putting the text in a `<wide>` tag.
 
 ---
 
+<lesson-top>
+
+Flex Layout
+
+</lesson-top>
+
+<lesson-bottom>
+
+Use `<flex-center>` to center elements:
+
+<flex-center>
+
+<red-square>1</red-square>
+
+<yellow-square>2</yellow-square>
+
+<blue-square>3</blue-square>
+
+</flex-center>
+
+Elements naturally flow horizontally and wrap around if there's not
+enough room.
+
+</lesson-bottom>
+
+---
+
+<lesson-top>
+
+Flex Layout
+
+</lesson-top>
+
+<lesson-bottom>
+
+Or use `<flex-left>` to left-align them:
+
+<flex-left>
+
+<red-square>1</red-square>
+
+<yellow-square>2</yellow-square>
+
+<blue-square>3</blue-square>
+
+</flex-left>
+
+Elements naturally flow horizontally and wrap around if there's not
+enough room.
+
+</lesson-bottom>
+
+---
+
+<lesson-top>
+
+Flex Layout
+
+</lesson-top>
+
+<lesson-bottom>
+
+Or use `<flex-right>` to right-align them:
+
+<flex-right>
+
+<red-square>1</red-square>
+
+<yellow-square>2</yellow-square>
+
+<blue-square>3</blue-square>
+
+</flex-right>
+
+Elements naturally flow horizontally and wrap around if there's not
+enough room.
+
+</lesson-bottom>
+
+---
+
 <lesson-section>
 
 # Bible Passages

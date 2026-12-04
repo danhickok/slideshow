@@ -150,29 +150,7 @@ Example:
 
 ### Special content tags
 
-The following tags provide some layout control over parts of the slide's content:
-
-`<centered>` and `<right-justified>` &mdash; Normally text in a slide is left-justified.  Use these tags to center or right-justify lines in the content.
-
-Example:
-
-```plaintext
-<centered>
-
-**Haiku**
-
-</centered>
-
-Soft rain starts to fall\
-Quiet drops tap on the leaves\
-Cool air calms ferrets
-
-<right-justified>
-
-*-- Anonymous*
-
-</right-justified>
-```
+The following tags provide some layout control by dividing a slide's content into parts:
 
 `<lesson-left>` and `<lesson-right>` &mdash; These tags allow you to divide the
 slide into a left half and a right half.  (Note that these tags take up the entire vertical space of the slide, so this doesn't leave any vertical room for a header or footer in the slide content.)
@@ -246,7 +224,31 @@ common types:
 
 </lesson-bottom>
 ```
+### Special elements
 
+The following elements give you additional control over layout:
+
+`<centered>` and `<right-justified>` &mdash; Normally text in a slide is left-justified.  Use these tags to center or right-justify lines in the content.
+
+Example:
+
+```plaintext
+<centered>
+
+**Haiku**
+
+</centered>
+
+Soft rain starts to fall\
+Quiet drops tap on the leaves\
+Cool air calms ferrets
+
+<right-justified>
+
+*-- Anonymous*
+
+</right-justified>
+```
 `<wide>` &mdash; This tag makes its contents big enough to stretch horizontally across the entire slide.  The less text, the larger the font.
 
 Example:
@@ -264,6 +266,37 @@ This is just a little smaller
 
 </wide>
 ```
+
+#### *Flex and Grid*
+
+`<flex-left>`, `<flex-center>`, and `<flex-right>` &mdash; These tags allow you to list elements in a row, be they paragraphs of text, images, or whatever.  The items are left-aligned, centered, or right-aligned, depending on the tag used.  The contents wrap around to the next row when they don't fit horizontally.
+
+Example:
+
+```plaintext
+<flex-center>
+
+First\
+Item
+
+Second\
+Item
+
+Third\
+Item
+
+</flex-center>
+```
+
+
+
+
+
+
+
+
+
+#### *Bible Passages*
 
 `<passage>` &mdash; This tag was designed specifically for Bible passages, but can be used for any text that exceeds the normal size of a slide.  The contents will scroll when you press the up or down arrow keys on the keyboard.
 
@@ -288,6 +321,11 @@ brackets removed.*
 
 </passage>
 ```
+
+### Simple Shapes
+
+
+
 ***Tip:***  Empty lines around tags are important.  This helps Reveal.js's Markdown interpretation engine distinguish tags (as containers) from their contents.  If something doesn't look right, try separating the tags with empty lines.
 
 
