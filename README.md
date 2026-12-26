@@ -675,7 +675,7 @@ Example:
 <lesson-image src="images/ancient-map.jpg" />
 ```
 
-The slide's background isn't limited to videos -- you can also use a video file.  Use a `<lesson-video>` element.
+The slide's background isn't limited to still images -- you can also use a video file.  Use a `<lesson-video>` element.
 
 Example:
 
