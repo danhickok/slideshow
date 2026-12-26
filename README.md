@@ -328,11 +328,11 @@ Here are the possible values that can be used for three-column grids:
 | --- | --- |
 | `<grid-1-1-1>` | Each column takes a third of the width of the slide |
 | `<grid-1-2-1>` | Left and right are 1/4, and the middle is 1/2 |
-| `<grid-1-3-1>` | Left and right are 1/5, and the middle is 1/2 |
-| `<grid-1-4-1>` | Left and right are 1/6, and the middle is 1/2 |
-| `<grid-1-5-1>` | Left and right are 1/7, and the middle is 1/2 |
-| `<grid-1-6-1>` | Left and right are 1/8, and the middle is 1/2 |
-| `<grid-1-7-1>` | Left and right are 1/9, and the middle is 1/2 |
+| `<grid-1-3-1>` | Left and right are 1/5, and the middle is 3/5 |
+| `<grid-1-4-1>` | Left and right are 1/6, and the middle is 2/3 |
+| `<grid-1-5-1>` | Left and right are 1/7, and the middle is 5/7 |
+| `<grid-1-6-1>` | Left and right are 1/8, and the middle is 3/4 |
+| `<grid-1-7-1>` | Left and right are 1/9, and the middle is 7/9 |
 | `<grid-2-1-2>` | Left and right are 2/5, and the middle is 1/5 |
 | `<grid-3-1-3>` | Left and right are 3/7, and the middle is 1/7 |
 | `<grid-4-1-4>` | Left and right are 4/9, and the middle is 1/9 |
@@ -674,6 +674,23 @@ Example:
 ```plaintext
 <lesson-image src="images/ancient-map.jpg" />
 ```
+
+The slide's background isn't limited to videos -- you can also use a video file.  Use a `<lesson-video>` element.
+
+Example:
+
+```plaintext
+<lesson-video src="media/ferret-fun.mp4" />
+```
+
+By default the video will play once, and with sound (if any).  Add the "loop" attribute to make the video repeat, and add the "muted" attribute to suppress the sound.
+
+Example:
+
+```plaintext
+<lesson-video src="media/slow-ferrets.mp4" loop muted />
+```
+
 <div style="border: 1pt solid black; padding: 10px;">
 
 ***Tip:*** Images formatted for the slideshow's target resolution of 1920x1080 pixels will work best.

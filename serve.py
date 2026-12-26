@@ -1,5 +1,5 @@
 import http.server
-import socketserver
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import mimetypes
 
 class NoCacheHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
@@ -9,16 +9,13 @@ class NoCacheHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
     self.send_header("Expires", "0")
     super().end_headers()
 
+PORT = 8000
+Handler = NoCacheHTTPRequestHandler
+
 mimetypes.init()
 mimetypes.add_type('text/javascript', '.js')
 mimetypes.add_type('text/javascript', '.mjs')
 
-PORT = 8000
-Handler = NoCacheHTTPRequestHandler
-
-with socketserver.TCPServer(("", PORT), Handler) as httpd:
-    print(f"Serving at http://localhost:{PORT}")
-    try:
-        httpd.serve_forever()
-    except KeyboardInterrupt:
-        print("\nServer stopped.")
+server = ThreadingHTTPServer(("localhost", PORT), Handler)
+print(f"Serving at http://localhost:{PORT}")
+server.serve_forever()

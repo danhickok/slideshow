@@ -26,7 +26,7 @@ const Simplifier = {
         slides[i].setAttribute("data-state", "lesson-section-background");
       }
 
-      // image-only slides
+      // image-only slides and custom backgrounds
       const lessonImage = slides[i].querySelector("lesson-image");
       if (lessonImage) {
         // this is necessary so that the pointer has full range of the slide
@@ -36,6 +36,18 @@ const Simplifier = {
         // slide images work best when they're sized to 1920x1080
         slides[i].setAttribute("data-background-image", lessonImage.getAttribute("src"));
         slides[i].setAttribute("data-background-size", "100%");
+      }
+
+      // video-only slides and video backgrounds
+      const lessonVideo = slides[i].querySelector("lesson-video");
+      if (lessonVideo) {
+        slides[i].setAttribute("data-background-video", lessonVideo.getAttribute("src"));
+        if (lessonVideo.hasAttribute("loop")) {
+          slides[i].setAttribute("data-background-video-loop", true);
+        }
+        if (lessonVideo.hasAttribute("muted")) {
+          slides[i].setAttribute("data-background-video-muted", true);
+        }
       }
 
       // auto-animate slides (see https://revealjs.com/auto-animate/)
