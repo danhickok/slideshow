@@ -675,13 +675,21 @@ Example:
 <lesson-image src="images/ancient-map.jpg" />
 ```
 
-The slide's background isn't limited to videos -- you can also use a video file.  Use a `<lesson-video>` element:
+The slide's background isn't limited to videos -- you can also use a video file.  Use a `<lesson-video>` element.
+
+Example:
 
 ```plaintext
 <lesson-video src="media/ferret-fun.mp4" />
 ```
 
+By default the video will play once, and with sound (if any).  Add the "loop" attribute to make the video repeat, and add the "muted" attribute to suppress the sound.
 
+Example:
+
+```plaintext
+<lesson-video src="media/slow-ferrets.mp4" loop muted />
+```
 
 <div style="border: 1pt solid black; padding: 10px;">
 
